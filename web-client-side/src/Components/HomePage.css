@@ -1,0 +1,60 @@
+#homepage {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+
+#navbar div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-right: 20px;
+}
+
+#navbar p {
+    margin-left: 20px;
+    width: 200px;
+    text-align: center;
+    font-size: 24px;
+}
+
+#homepage_contain {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#homepage_contain h1 {
+    font-size: 82px;
+    margin: 10px;
+    font-family: "Caveat", cursive;
+    font-weight: 500;
+    font-style: normal;
+    font-optical-sizing: auto;
+}
+
+#homepage_contain p {
+    margin: 0;
+    padding: 0;
+    font-size: 24px;
+}
+
+/* #navbar button:last-of-type {
+    margin-right: 50px;
+} */
